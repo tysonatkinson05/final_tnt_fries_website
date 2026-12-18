@@ -224,25 +224,25 @@ h1, h2, h3, h4, h5,
 }
 
 .section-fries-about {
-  background: #fff url("../images/icons-fry-bg-1.svg") center / cover no-repeat;
+  background: #fff url("../icons/icons-fry-bg-1.svg") center / cover no-repeat;
 }
 
 .section-fries-menu {
-  background: #fff url("../images/icons-fry-bg-2.svg") center / cover no-repeat;
+  background: #fff url("../icons/icons-fry-bg-2.svg") center / cover no-repeat;
 }
 
-.testimonial-card {
+.card.testimonial-card {
   height: 100%;
+  justify-content: flex-start;
 }
 
 .testimonial-card .card-title {
-  font-size: 1.25rem;
+  font-size: clamp(1.5rem, 2vw, 1.9rem);
 }
 
 .carousel-photo {
   width: 100%;
-  height: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: 0.5rem;
   border: 1px solid var(--tt-grey);
@@ -276,7 +276,7 @@ h1, h2, h3, h4, h5,
 
 .category-nav a {
   font-family: "Passion One", sans-serif;
-  font-size: 1.25rem;
+  font-size: clamp(1.75rem, 2.6vw, 2.5rem);
   color: var(--tt-grey);
   text-decoration: none;
 }
@@ -297,15 +297,38 @@ h1, h2, h3, h4, h5,
 }
 
 .mascot {
-  max-height: 220px;
-  width: auto;
+  width: min(100%, 380px);
+  height: auto;
 }
 
-/* ---------- Footer ---------- */
+.card.menu-card {
+  height: 100%;
+  justify-content: flex-start;
+}
+
+.card.menu-card .card-title {
+  font-size: clamp(1.4rem, 2vw, 1.75rem);
+}
+
+.card.menu-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.card.menu-card .btn {
+  --bs-btn-padding-y: 0.4rem;
+  --bs-btn-padding-x: 1.5rem;
+  --bs-btn-font-size: 1rem;
+}
+
+.menu-card img {
+  width: 100%;
+}
+
 .tt-footer {
   background-color: var(--tt-cream);
   position: relative;
-  overflow: hidden;          /* crops the burger at the bottom edge */
+  overflow: hidden;          
 }
 
 .tt-footer h2 {
@@ -324,28 +347,34 @@ h1, h2, h3, h4, h5,
   color: var(--tt-red);
 }
 
+.tt-footer .container {
+  position: relative;
+}
+
 .footer-burger-wrap {
+  display: flex;
+  justify-content: center;
   height: 11rem;
   overflow: hidden;
-  display: absolute;
-  right:0;
-  justify-content: center;
 }
 
 .footer-burger {
   display: block;
   width: min(100%, 340px);
   height: auto;
-  flex-shrink: 0;
 }
 
 @media (min-width: 768px) {
   .footer-burger-wrap {
-    height: 13rem;
-    justify-content: flex-end;
+    position: absolute;
+    right: 0.75rem;
+    bottom: -12rem;
+    display: block;
+    height: auto;
+    overflow: visible;
   }
 
   .footer-burger {
-    width: min(100%, 440px);
+    width: 440px;
   }
 }

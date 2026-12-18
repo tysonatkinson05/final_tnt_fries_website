@@ -1,29 +1,284 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>TNT Fries</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/main.css">
-  </head>
-  <body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn the story behind T&T Fries, a locally owned food truck in Nepean and Ottawa, and see what our customers are saying.">
+  <title>T&T Fries | About</title>
 
-    <nav class="navbar navbar-expand-lg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nata+Sans:wght@100..900&family=Passion+One:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-md tt-navbar py-2" aria-label="Main navigation">
       <div class="container">
         <a class="navbar-brand" href="index.html">
-          <img src="icons/tnt-fries-logo.svg" alt="TNT Fries" height="32">
+          <img src="icons/tnt-fries-logo.svg" alt="T&T Fries logo" width="100" height="40">
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNav" aria-controls="mainNav"
+                aria-expanded="false" aria-label="Toggle navigation">
+          <img src="icons/icons-burger-menu.svg" alt="" width="40" height="40">
         </button>
-        <div class="collapse navbar-collapse" id="mainNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-            <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+          <ul class="navbar-nav align-items-md-center gap-md-3">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="btn btn-tt btn-sm mt-2 mt-md-0" href="menu.html">Order Now</a>
+            </li>
           </ul>
         </div>
       </div>
     </nav>
+  </header>
 
+  <main>
+    <section class="py-5" aria-labelledby="story-heading">
+      <div class="container py-lg-4">
+        <div class="row align-items-center g-4 g-lg-5">
+
+          <div class="col-lg-6">
+            <h1 id="story-heading" class="page-title mb-1">Our Story</h1>
+            <h2 class="h3 mb-4">What makes us who we are</h2>
+            <p>
+              Welcome to T&amp;T Fries, your go-to destination for a delicious and satisfying
+              fast food experience on wheels! Nestled at 31 Northside Rd, Nepean, ON K2H 5Z5,
+              our vibrant food truck is a culinary haven for those craving a fusion of flavours
+              and a burst of excitement in every bite.
+            </p>
+            <p class="mb-0">
+              At T&amp;T Fries, we take pride in crafting an eclectic menu that caters to every
+              taste bud. Indulge in the classic goodness of our hot dogs, grilled to perfection
+              and adorned with an array of mouthwatering toppings that will transport you to
+              flavour paradise. Our French fries are a crispy delight, golden brown and seasoned
+              to perfection, offering the ideal crunchy companion to your meal.
+            </p>
+          </div>
+
+          <div class="col-lg-6">
+            <img class="img-fluid rounded shadow w-100"
+                 src="images/truck-image.jpg"
+                 alt="The T&T Fries food truck parked outdoors with customers lined up at the window"
+                 width="536" height="449"
+                 loading="lazy">
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section-fries-about py-5" aria-labelledby="reviews-heading">
+      <div class="container py-lg-4">
+        <h2 id="reviews-heading" class="page-title text-uppercase mb-4">
+          What's everyone saying
+        </h2>
+
+        <div class="row row-cols-1 row-cols-lg-3 g-4">
+
+          <div class="col">
+            <article class="card card-tan testimonial-card p-4">
+              <h3 class="card-title">Lisa MacNaughton</h3>
+              <blockquote class="mb-0">
+                <p class="mb-0">
+                  Found this amazing food truck last summer and was happy to see it was back!
+                  Enjoyed yummy hot dogs (plenty of toppings available) and shared delicious
+                  fries and the best crispy onion rings. Great service and ample serving sizes
+                  were appreciated!
+                </p>
+              </blockquote>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card card-orange testimonial-card p-4">
+              <h3 class="card-title">Margaret</h3>
+              <blockquote class="mb-0">
+                <p class="mb-0">
+                  My mom and I come here quite a bit. Their poutine and burgers are very
+                  delicious here. The service is amazing and quick, very friendly staff, the
+                  prices are very reasonable for what you get. I highly recommend this place.
+                </p>
+              </blockquote>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card card-tan testimonial-card p-4">
+              <h3 class="card-title">Konfident 613</h3>
+              <blockquote class="mb-0">
+                <p class="mb-0">
+                  If you haven't had a amazing burger, or just spectacular food in general,
+                  then you need to try this chip truck. I've tried a lot of chip trucks around
+                  Ottawa, mind you I've lived here my whole life, and by far the best truck
+                  I've tried here, so bring yourself down to the TNT chip truck, and let your
+                  taste buds explode with richful flavouring, and overall, fantastic food.
+                </p>
+              </blockquote>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band py-5" aria-labelledby="gallery-heading">
+      <div class="container">
+        <h2 id="gallery-heading" class="visually-hidden">Photo gallery</h2>
+
+        <div id="photoCarousel" class="carousel slide" data-bs-ride="carousel"
+             aria-label="T&T Fries photo gallery">
+
+          <div class="carousel-inner">
+
+            <div class="carousel-item active">
+              <div class="row g-3 justify-content-center">
+                <div class="col-12 col-md-4">
+                  <img class="carousel-photo"
+                       src="images/carousell-images-01.jpg"
+                       alt="Smiling cook in a yellow shirt holding a large bag of Prince Edward Island potatoes"
+                       width="536" height="554">
+                </div>
+                <div class="col-md-4 d-none d-md-block">
+                  <img class="carousel-photo" src="images/carousell-images-02.jpg" alt="" aria-hidden="true" width="536" height="554" loading="lazy">
+                </div>
+                <div class="col-md-4 d-none d-md-block">
+                  <img class="carousel-photo" src="images/carousell-images-03.jpg" alt="" aria-hidden="true" width="553" height="554" loading="lazy">
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row g-3 justify-content-center">
+                <div class="col-12 col-md-4">
+                  <img class="carousel-photo"
+                       src="images/carousell-images-02.jpg"
+                       alt="A T&T Fries team member handing an order through the truck window to two customers"
+                       width="536" height="554" loading="lazy">
+                </div>
+                <div class="col-md-4 d-none d-md-block">
+                  <img class="carousel-photo" src="images/carousell-images-03.jpg" alt="" aria-hidden="true" width="553" height="554" loading="lazy">
+                </div>
+                <div class="col-md-4 d-none d-md-block">
+                  <img class="carousel-photo" src="images/carousell-images-04.jpg" alt="" aria-hidden="true" width="526" height="554" loading="lazy">
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row g-3 justify-content-center">
+                <div class="col-12 col-md-4">
+                  <img class="carousel-photo"
+                       src="images/carousell-images-03.jpg"
+                       alt="Roadside sign at 31 Northside Road marking the Nepean food truck location"
+                       width="553" height="554" loading="lazy">
+                </div>
+                <div class="col-md-4 d-none d-md-block">
+                  <img class="carousel-photo" src="images/carousell-images-04.jpg" alt="" aria-hidden="true" width="526" height="554" loading="lazy">
+                </div>
+                <div class="col-md-4 d-none d-md-block">
+                  <img class="carousel-photo" src="images/carousell-images-01.jpg" alt="" aria-hidden="true" width="536" height="554" loading="lazy">
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row g-3 justify-content-center">
+                <div class="col-12 col-md-4">
+                  <img class="carousel-photo"
+                       src="images/carousell-images-04.jpg"
+                       alt="Close-up of golden seasoned french fries"
+                       width="526" height="554" loading="lazy">
+                </div>
+                <div class="col-md-4 d-none d-md-block">
+                  <img class="carousel-photo" src="images/carousell-images-01.jpg" alt="" aria-hidden="true" width="536" height="554" loading="lazy">
+                </div>
+                <div class="col-md-4 d-none d-md-block">
+                  <img class="carousel-photo" src="images/carousell-images-02.jpg" alt="" aria-hidden="true" width="536" height="554" loading="lazy">
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="carousel-indicators position-relative mx-0 mt-4 mb-0">
+            <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="0"
+                    class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="tt-footer pt-5">
+    <div class="container">
+      <div class="row align-items-start g-4">
+
+        <section class="col-6 col-md-3 pb-4" aria-labelledby="locations-heading">
+          <h2 id="locations-heading">Our Locations</h2>
+          <address class="small mb-0">
+            <p class="d-flex gap-2">
+              <img src="icons/icons-location-pin.svg" alt="" width="20" height="20">
+              <span>31 Northside Rd, Nepean, ON<br>K2H 5Z5</span>
+            </p>
+            <p class="d-flex gap-2 mb-0">
+              <img src="icons/icons-location-pin.svg" alt="" width="20" height="20">
+              <span>117 Cyrville road, Ottawa ON<br>K1J 7S6</span>
+            </p>
+          </address>
+        </section>
+
+        <section class="col-6 col-md-3 pb-4" aria-labelledby="contacts-heading">
+          <h2 id="contacts-heading">Contacts</h2>
+          <ul class="list-unstyled small mb-0">
+            <li class="mb-2">
+              <a href="#" class="d-flex align-items-center gap-2">
+                <img src="icons/icons-facebook.svg" alt="" width="20" height="20">Facebook
+              </a>
+            </li>
+            <li class="mb-2">
+              <a href="#" class="d-flex align-items-center gap-2">
+                <img src="icons/icons-instagram.svg" alt="" width="20" height="20">Instagram
+              </a>
+            </li>
+            <li class="mb-0">
+              <a href="#" class="d-flex align-items-center gap-2">
+                <img src="icons/icons-email.svg" alt="" width="20" height="20">E-mail
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <div class="col-12 col-md-6 align-self-md-end">
+          <div class="footer-burger-wrap">
+            <img class="footer-burger" src="icons/icons-footer-burger.svg" alt="" loading="lazy">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
