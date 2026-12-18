@@ -1,28 +1,213 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>TNT Fries</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/main.css">
-  </head>
-  <body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="T&T Fries is a locally owned food truck in Nepean and Ottawa serving smash burgers, fresh crispy fries, poutine and more.">
+  <title>T&T Fries | Home</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nata+Sans:wght@100..900&family=Passion+One:wght@400;700;900&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/main.css">
+</head>
 
-    <nav class="navbar navbar-expand-lg">
+<body>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header>
+    <nav class="navbar navbar-expand-md tt-navbar py-2" aria-label="Main navigation">
       <div class="container">
         <a class="navbar-brand" href="index.html">
-          <img src="icons/tnt-fries-logo.svg" alt="TNT Fries" height="32">
+          <img src="icons/tnt-fries-logo.svg" alt="T&T Fries logo" width="100" height="40">
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNav" aria-controls="mainNav"
+                aria-expanded="false" aria-label="Toggle navigation">
+          <img src="icons/icons-burger-menu.svg" alt="" width="40" height="40">
         </button>
-        <div class="collapse navbar-collapse" id="mainNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-            <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+          <ul class="navbar-nav align-items-md-center gap-md-3">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="btn btn-tt btn-sm mt-2 mt-md-0" href="menu.html">Order Now</a>
+            </li>
           </ul>
         </div>
       </div>
     </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <picture>
+        <!-- Wider crops for tablets and desktops -->
+        <img class="hero-img"
+             src="originals/banner-image-1920.jpg"
+             srcset="originals/banner-image-800.jpg 800w,
+                     originals/banner-image-1200.jpg 1200w,
+                     originals/banner-image-1920.jpg 1920w"
+             sizes="100vw"
+             alt="Close-up of hands holding a cheeseburger with tomato, lettuce and melted cheese"
+             width="1920" height="1115"
+             fetchpriority="high">
+      </picture>
+
+      <div class="container hero-content py-5">
+        <div class="col-lg-8" data-aos="fade-up">
+          <h1 id="hero-heading">We let our food do the talking. Take a bite.</h1>
+          <p class="fs-5 mt-3">
+            We're your go-to destination for a delicious<br class="d-none d-md-inline">
+            and satisfying fast food experience on wheels!
+          </p>
+          <div class="d-flex flex-wrap gap-2 mt-4">
+            <a href="menu.html" class="btn btn-tt btn-sm">View Our Menu</a>
+            <a href="menu.html" class="btn btn-tt-outline btn-sm">Place an Order</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEELING HUNGRY ===== -->
+    <section class="py-5" aria-labelledby="hungry-heading">
+      <div class="container">
+        <div class="row align-items-stretch g-4">
+
+          <div class="col-lg-6">
+            <article class="card card-dark h-100 p-4 p-lg-5">
+              <h2 id="hungry-heading" class="h3">Feeling Hungry?</h2>
+              <p class="small">
+                You can find a wide variety of fry truck food. From our fresh, crispy fries
+                and our delicious spring rolls to our award-winning smash burgers.
+              </p>
+              <p class="small">Customize. Mix &amp; match. Do your thing.</p>
+              <div class="d-flex flex-wrap gap-2 mt-3">
+                <a href="menu.html" class="btn btn-tt btn-sm">Order Now</a>
+                <a href="menu.html" class="btn btn-tt-light btn-sm">Menu</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="collage">
+              <img class="collage-back"
+                   src="images/poutine-options-04.jpg"
+                   alt="Poutine topped with cheese curds and gravy in a paper tray"
+                   width="311" height="303"
+                   loading="lazy">
+              <img class="collage-front"
+                   src="images/menu-item-01.jpg"
+                   alt="Hands holding a smash burger with melted cheese"
+                   width="311" height="303"
+                   loading="lazy">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHO WE ARE ===== -->
+    <section class="section-band py-5" aria-labelledby="who-heading">
+      <div class="container">
+        <div class="row align-items-stretch g-4">
+          <div class="col-lg-6">
+            <img class="img-fluid rounded shadow"
+                 src="images/truck-image.jpg"
+                 alt="The T&T Fries food truck parked outdoors with customers lined up at the window"
+                 width="800" height="669"
+                 loading="lazy">
+          </div>
+
+          <div class="col-lg-6">
+            <article class="card card-tan h-100 p-4 p-lg-5">
+              <h2 id="who-heading" class="h3">Who We Are</h2>
+              <p class="small">
+                We are a locally owned food-truck with two spots, one located in Nepean,
+                and the other located in Cyrville. We offer a large variety of options.
+              </p>
+              <p class="small">
+                Come check us out! You will be greeted with kindness and scrumptious food.
+              </p>
+              <div>
+                <a href="about.html" class="btn btn-tt btn-sm">Learn More</a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="tt-footer pt-5">
+    <div class="container">
+      <div class="row align-items-start g-4">
+
+        <div class="col-6 col-md-3 pb-4" aria-labelledby="locations-heading">
+          <h2 id="locations-heading">Our Locations</h2>
+          <address class="small mb-0">
+           <p class="d-flex gap-2">
+              <img src="icons/icons-location-pin.svg" alt="" width="20" height="20">
+              <span>31 Northside Rd, Nepean, ON<br>K2H 5Z5</span>
+            </p>
+           <p class="d-flex gap-2 mb-0">
+             <img src="icons/icons-location-pin.svg" alt="" width="20" height="20">
+              <span>117 Cyrville road, Ottawa ON<br>K1J 7S6</span>
+            </p>
+          </address>
+        </div>
+
+        <div class="col-6 col-md-3 pb-4" aria-labelledby="contacts-heading">
+          <h2 id="contacts-heading">Contacts</h2>
+          <ul class="list-unstyled small mb-0">
+            <li class="mb-2">
+              <a href="#" class="d-flex align-items-center gap-2">
+                <img src="icons/icons-facebook.svg" alt="" width="20" height="20">Facebook
+              </a>
+           </li>
+           <li class="mb-2">
+              <a href="#" class="d-flex align-items-center gap-2">
+               <img src="icons/icons-instagram.svg" alt="" width="20" height="20">Instagram
+              </a>
+            </li>
+           <li class="mb-0">
+              <a href="#" class="d-flex align-items-center gap-2">
+               <img src="icons/icons-email.svg" alt="" width="20" height="20">E-mail
+              </a>
+            </li>
+         </ul>
+        </div>
+
+          <div class="col-12 col-md-6 align-self-md-end">
+            <div class="footer-burger-wrap">
+              <img class="footer-burger" src="icons/icons-footer-burger.svg" alt="" loading="lazy">
+            </div>
+          </div>
+
+      </div>
+   </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

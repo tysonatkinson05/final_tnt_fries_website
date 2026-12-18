@@ -1,0 +1,351 @@
+:root {
+  --tt-red: #f30008;
+  --tt-orange: #ff8f17;
+  --tt-yellow: #ffde32;
+  --tt-grey: #4a4945;
+  --tt-cream: #f8efdf;
+  --tt-card: #f2d8ca;
+  --tt-band: #e9d3c3;
+
+  --bs-body-font-family: "Nata Sans", sans-serif;
+  --bs-body-color: var(--tt-grey);
+  --bs-body-bg: var(--tt-cream);
+}
+
+h1, h2, h3, h4, h5,
+.display-font {
+  font-family: "Passion One", sans-serif;
+  font-weight: 700;
+  color: var(--tt-grey);
+  letter-spacing: 0.5px;
+}
+
+.page-title {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+}
+
+.tt-navbar {
+  background-color: var(--tt-cream);
+  border-bottom: 8px solid var(--tt-orange);
+}
+
+.tt-navbar .nav-link {
+  color: var(--tt-red);
+  font-weight: 600;
+}
+
+.tt-navbar .nav-link:hover,
+.tt-navbar .nav-link.active {
+  color: var(--tt-orange);
+}
+
+.navbar-toggler {
+  border: 0;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 143, 23, 0.4);
+}
+
+.btn-tt,
+.btn-tt-outline,
+.btn-tt-light {
+  font-family: "Passion One", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 50rem;
+  padding-inline: 1.5rem;
+}
+
+.btn-tt {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--tt-orange);
+  --bs-btn-border-color: var(--tt-orange);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--tt-red);
+  --bs-btn-hover-border-color: var(--tt-red);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--tt-red);
+  --bs-btn-active-border-color: var(--tt-red);
+}
+
+.btn-tt-outline {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: var(--tt-orange);
+  --bs-btn-border-width: 2px;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--tt-orange);
+  --bs-btn-hover-border-color: var(--tt-orange);
+}
+
+.btn-tt-light {
+  --bs-btn-color: var(--tt-orange);
+  --bs-btn-bg: var(--tt-cream);
+  --bs-btn-border-color: var(--tt-cream);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--tt-red);
+  --bs-btn-hover-border-color: var(--tt-red);
+}
+
+.hero {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero picture {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(74, 73, 69, 0.7), rgba(74, 73, 69, 0.15));
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+}
+
+.hero-content h1 {
+  color: #fff;
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.card-dark,
+.card-tan,
+.card-orange {
+  border: 0;
+  border-radius: 0.75rem;
+}
+
+.card-dark {
+  background-color: var(--tt-grey);
+  color: var(--tt-cream);
+}
+
+.card-tan {
+  background-color: var(--tt-card);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.card-orange {
+  background-color: var(--tt-orange);
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.card-dark,
+.card-tan {
+  justify-content: center;
+}
+
+.card-dark h2,
+.card-tan h2 {
+  font-size: clamp(2rem, 3.2vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+.card-dark h2 {
+  color: var(--tt-cream);
+}
+
+.card-orange h2,
+.card-orange h3 {
+  color: #fff;
+}
+
+.card-dark p,
+.card-tan p {
+  font-size: clamp(1rem, 1.3vw, 1.2rem);
+  line-height: 1.6;
+}
+
+.card-dark .btn,
+.card-tan .btn {
+  --bs-btn-padding-y: 0.7rem;
+  --bs-btn-padding-x: 2.25rem;
+  --bs-btn-font-size: 1.35rem;
+}
+
+.card-orange .btn-tt {
+  --bs-btn-color: var(--tt-orange);
+  --bs-btn-bg: var(--tt-cream);
+  --bs-btn-border-color: var(--tt-cream);
+}
+
+.collage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+.collage img {
+  position: absolute;
+  width: 56%;
+  height: auto;
+  aspect-ratio: 1 / 1;      
+  object-fit: cover;
+  border: 1px solid var(--tt-grey);
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.collage .collage-back {
+  left: 0;
+  bottom: 0;
+}
+
+.collage .collage-front {
+  right: 0;
+  top: 0;
+  z-index: 2;
+}
+
+.section-band {
+  background-color: var(--tt-band);
+}
+
+.section-fries-about {
+  background: #fff url("../images/icons-fry-bg-1.svg") center / cover no-repeat;
+}
+
+.section-fries-menu {
+  background: #fff url("../images/icons-fry-bg-2.svg") center / cover no-repeat;
+}
+
+.testimonial-card {
+  height: 100%;
+}
+
+.testimonial-card .card-title {
+  font-size: 1.25rem;
+}
+
+.carousel-photo {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  border: 1px solid var(--tt-grey);
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 0;
+  background-color: var(--tt-grey);
+}
+
+.menu-search {
+  border: 2px solid #1a1a1a;
+  border-radius: 0.5rem;
+  background: transparent;
+  max-width: 480px;
+}
+
+.menu-search .form-control {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  font-weight: 600;
+}
+
+.menu-search .btn {
+  border: 0;
+}
+
+.category-nav a {
+  font-family: "Passion One", sans-serif;
+  font-size: 1.25rem;
+  color: var(--tt-grey);
+  text-decoration: none;
+}
+
+.category-nav a.active {
+  color: var(--tt-orange);
+  text-decoration: underline;
+}
+
+.category-nav a:hover {
+  color: var(--tt-red);
+}
+
+.menu-card img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.25rem;
+}
+
+.mascot {
+  max-height: 220px;
+  width: auto;
+}
+
+/* ---------- Footer ---------- */
+.tt-footer {
+  background-color: var(--tt-cream);
+  position: relative;
+  overflow: hidden;          /* crops the burger at the bottom edge */
+}
+
+.tt-footer h2 {
+  font-size: 1.75rem;
+  line-height: 1;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.tt-footer a {
+  color: var(--tt-grey);
+  text-decoration: none;
+}
+
+.tt-footer a:hover {
+  color: var(--tt-red);
+}
+
+.footer-burger-wrap {
+  height: 11rem;
+  overflow: hidden;
+  display: absolute;
+  right:0;
+  justify-content: center;
+}
+
+.footer-burger {
+  display: block;
+  width: min(100%, 340px);
+  height: auto;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .footer-burger-wrap {
+    height: 13rem;
+    justify-content: flex-end;
+  }
+
+  .footer-burger {
+    width: min(100%, 440px);
+  }
+}
